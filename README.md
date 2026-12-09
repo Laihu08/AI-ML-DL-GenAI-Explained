@@ -1,5 +1,9 @@
 # AI, Machine Learning, Deep Learning & Generative AI - Simplified
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="AI, ML, DL &amp; GenAI: Everyday examples for four core AI concepts">
+</p>
+
 ## 🚀 Understanding AI & Its Subfields with Everyday Examples
 
 Artificial Intelligence (AI) is transforming our world, but what exactly are **AI, Machine Learning, Deep Learning, and Generative AI**? Let’s break them down in a simple way with real-life examples!  
